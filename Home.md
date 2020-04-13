@@ -14,6 +14,6 @@ On terminal runserver by this command_ python "C:\Users\Lenovo\projects\USER_INT
 open in browser with this url "http://127.0.0.1:8000/"
 ![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(131).png)
 ![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(132).png)
-![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(133).png)
 ![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(134).png)
-![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(135).png)
+![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(136).png)
+![](https://github.com/princemehta2001/PSC_PROJECT_2020/blob/master/screenshot/Screenshot%20(137).png)
